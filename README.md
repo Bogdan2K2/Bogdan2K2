@@ -36,19 +36,19 @@ I build practical software projects across Java, .NET, web, and security.
 
 <p align="center">
   <a href="https://github.com/Bogdan2K2/CTS">
-    <img src="https://github-readme-stats.vercel.app/api/pin/?username=Bogdan2K2&repo=CTS&theme=github_dark&hide_border=true" alt="CTS"/>
+    <img src="assets/cards/cts.svg" alt="CTS project card"/>
   </a>
   <a href="https://github.com/Bogdan2K2/Virus-Scanner">
-    <img src="https://github-readme-stats.vercel.app/api/pin/?username=Bogdan2K2&repo=Virus-Scanner&theme=github_dark&hide_border=true" alt="Virus Scanner"/>
+    <img src="assets/cards/virus-scanner.svg" alt="Virus Scanner project card"/>
   </a>
 </p>
 
 <p align="center">
   <a href="https://github.com/Bogdan2K2/MAUIWheaterApp">
-    <img src="https://github-readme-stats.vercel.app/api/pin/?username=Bogdan2K2&repo=MAUIWheaterApp&theme=github_dark&hide_border=true" alt="MAUIWheaterApp"/>
+    <img src="assets/cards/maui-weather.svg" alt="MAUIWheaterApp project card"/>
   </a>
   <a href="https://github.com/Bogdan2K2/REBORNTECH">
-    <img src="https://github-readme-stats.vercel.app/api/pin/?username=Bogdan2K2&repo=REBORNTECH&theme=github_dark&hide_border=true" alt="REBORNTECH"/>
+    <img src="assets/cards/reborntech.svg" alt="REBORNTECH project card"/>
   </a>
 </p>
 
