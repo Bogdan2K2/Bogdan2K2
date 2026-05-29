@@ -61,3 +61,4 @@ I build practical software projects across Java, .NET, web, and security.
 ## Connect
 
 - GitHub: [@Bogdan2K2](https://github.com/Bogdan2K2)
+- Portfolio: keep this profile pinned-project section updated to reflect your latest work
